@@ -1,0 +1,35 @@
+# Major US Cities Road Network (20 Locations)
+# Format: <Source> <Destination> <Distance_in_miles>
+
+Seattle Portland 174
+Seattle SaltLakeCity 830
+Portland SanFrancisco 635
+SanFrancisco LosAngeles 383
+SanFrancisco LasVegas 568
+LosAngeles LasVegas 270
+LosAngeles Phoenix 372
+LasVegas SaltLakeCity 420
+LasVegas Denver 750
+Phoenix Denver 800
+Phoenix Dallas 1060
+SaltLakeCity Denver 520
+Denver Minneapolis 910
+Denver Dallas 790
+Dallas Houston 240
+Dallas Atlanta 780
+Houston Atlanta 800
+Houston Miami 1190
+Minneapolis Chicago 410
+Minneapolis StLouis 570
+StLouis Chicago 300
+StLouis Atlanta 550
+Chicago Detroit 280
+Chicago Boston 980
+Detroit NewYork 610
+Detroit Washington 470
+Atlanta Miami 660
+Atlanta Washington 640
+Miami Washington 1050
+Washington Philadelphia 140
+Philadelphia NewYork 95
+NewYork Boston 220

@@ -1,0 +1,25 @@
+# Compiles binaries & Object files
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+*.ilk
+
+# Build directories
+build/
+bin/
+out/
+
+# IDE configurations
+.vscode/
+.vs/
+*.user
+*.suo
+*.sln
+*.vcxproj
+*.filters
+
+# OS metadata
+.DS_Store
+Thumbs.db
